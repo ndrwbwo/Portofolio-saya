@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>YUSTITO ANDRE WIBOWO</h1>
+            <p>Web Developer & Tech Enthusiast</p>
+        </div>
+    </header>
+
+    <section id="about" class="container">
+        <h2>Tentang Saya</h2>
+        <div class="about-content">
+            <img src="photo-profil.png" alt="Foto Diri" class="profile-img">
+            <p>Halo! Saya adalah seorang mahasiswa yang tertarik dengan dunia teknologi. Saya senang mempelajari hal baru dan membangun solusi digital yang bermanfaat.</p>
+        </div>
+    </section>
+
+    <section id="info" class="container row">
+        <div class="col">
+            <h2>Riwayat Pendidikan</h2>
+            <ul>
+                <li><strong>Universitas Lampung</strong> - S1 Manajajemen Internasional (2024 - Sekarang)</li>
+                <li><strong>SMA Negeri 1 Metro</strong> - IPA (2021 - 2024)</li>
+            </ul>
+        </div>
+        <div class="col">
+            <h2>Keahlian</h2>
+            <div class="skills">
+                <span class="skill-badge">HTML</span>
+                <span class="skill-badge">CSS</span>
+                <span class="skill-badge">JavaScript</span>
+                <span class="skill-badge">IoT Basic</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2>Proyek Saya</h2>
+        
+        <div class="filter-buttons">
+            <button class="btn-filter active" data-filter="all">Semua</button>
+            <button class="btn-filter" data-filter="web">Web Dev</button>
+            <button class="btn-filter" data-filter="iot">Jaringan/IoT</button>
+        </div>
+
+        <div class="project-grid">
+            <div class="project-item web">
+                <h3>Website Toko Online</h3>
+                <p>E-commerce sederhana menggunakan HTML & CSS.</p>
+                <span class="tag">Web Dev</span>
+            </div>
+            <div class="project-item iot">
+                <h3>Smart Home System</h3>
+                <p>Prototipe pengontrol lampu otomatis berbasis IoT.</p>
+                <span class="tag">Jaringan/IoT</span>
+            </div>
+            <div class="project-item web">
+                <h3>Aplikasi Catatan</h3>
+                <p>Aplikasi pengelola tugas harian berbasis web.</p>
+                <span class="tag">Web Dev</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Hubungi Saya</h2>
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="message">Pesan Anda:</label>
+                <textarea id="message" placeholder="Tulis pesan Anda di sini..."></textarea>
+                <p id="error-message"></p>
+            </div>
+            <button type="submit" class="btn-submit">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Yustito Andre Wibowo. All rights reserved.</p>
+        <div class="socials">
+            <a href="#">GitHub</a> | <a href="#">LinkedIn</a> | <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
